@@ -1,0 +1,3 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.physiofit.app'; compileSdk 35
+ defaultConfig { applicationId 'com.physiofit.app'; minSdk 23; targetSdk 35 } }
